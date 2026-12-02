@@ -55,7 +55,7 @@ The input is 15. So the output is also 15.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T07:27:01.610Z  
+**Submitted:** 2026-12-02T07:27:06.822Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
