@@ -4,13 +4,13 @@ using namespace std;
 int main() {
     int num;
     if(num>0){
-        cout<<"Positive  "<<endl;
+        cout<<"Positive"<<endl;
     }
     else if(num==0){
         cout<<"Zero"<<endl;
     }
     else{
-        cout<<"Negative "<<endl;
+        cout<<"Negative"<<endl;
     }
     return 0;
 }
