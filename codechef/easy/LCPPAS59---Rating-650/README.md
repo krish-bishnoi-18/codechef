@@ -49,7 +49,7 @@ Negative
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T16:13:13.633Z  
+**Submitted:** 2026-12-13T16:13:40.234Z  
 
 ```c_cpp
 #include <iostream>
@@ -58,13 +58,13 @@ using namespace std;
 int main() {
     int num;
     if(num>0){
-        cout<<"Positive  "<<endl;
+        cout<<"Positive"<<endl;
     }
     else if(num==0){
         cout<<"Zero"<<endl;
     }
     else{
-        cout<<"Negative "<<endl;
+        cout<<"Negative"<<endl;
     }
     return 0;
 }
