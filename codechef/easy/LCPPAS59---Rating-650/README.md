@@ -49,7 +49,7 @@ Negative
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T16:13:40.234Z  
+**Submitted:** 2026-12-13T16:14:36.752Z  
 
 ```c_cpp
 #include <iostream>
@@ -57,6 +57,7 @@ using namespace std;
 
 int main() {
     int num;
+    cin>>num;
     if(num>0){
         cout<<"Positive"<<endl;
     }
