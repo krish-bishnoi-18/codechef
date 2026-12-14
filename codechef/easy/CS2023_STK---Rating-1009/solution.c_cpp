@@ -1,0 +1,46 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int t;
+    cin>>t;
+    while(t--){
+        int n;
+        cin>>n;
+        int a[n],b[n];
+        for(int i=0;i<n;i++){
+            cin>>a[i];
+        }
+        for(int i=0;i<n;i++){
+            cin>>b[i];
+        }
+        int os=0,oa=0,mos=0,moa=0;
+        for(int i =0;i<n;i++){
+            if(a[i]!=0){
+                os++;
+            }
+            else{
+                os=0;
+            }
+            if(b[i]!=0){
+                oa++;
+            }
+            else{
+                oa=0;
+            }
+            mos=max(mos,os);
+            moa=max(moa,oa);
+        }
+        if(mos>moa){
+            cout<<"OM"<<endl;
+        }
+        else if(mos<moa){
+            cout<<"ADDY"<<endl;
+        }
+        else{
+            cout<<"DRAW"<<endl;
+        }
+    }
+	// your code goes here
+
+}
